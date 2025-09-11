@@ -1,3 +1,65 @@
+# 🌍 Parcial Países  
+
+Aplicación desarrollada en React + Vite como parte de un proyecto académico.  
+El objetivo es listar países y mostrar detalles
+
+---
+
+## 🚀 Tecnologías utilizadas  
+
+- ⚛️ React
+- ⚡ Vite
+
+---
+
+## 👥 Equipo de trabajo  
+
+Este proyecto fue desarrollado en conjunto, aplicando metodologías de colaboración y control de versiones con Git & GitHub.  
+
+- 👨‍💻 [Juan David Rengifo Medranda](https://github.com/jrem08)  
+- 👨‍💻 Maikel Zapata – Desarrollo de componentes y apoyo en UI  
+
+> 💡 Aprendimos a trabajar en equipo, resolver conflictos de código y mantener un flujo de trabajo organizado con ramas y commits claros.  
+
+---
+
+## 📂 Estructura del proyecto  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
