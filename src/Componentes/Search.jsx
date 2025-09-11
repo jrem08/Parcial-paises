@@ -15,7 +15,7 @@ function Search({ setCountries }) {
   };
 
   return (
-    <div>
+    <div className="search-container">
       <input
         type="text"
         value={searchTerm}
